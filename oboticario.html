@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cadastro | Revendedores Grupo Boticário- Renda Extra Para Você!</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#f4f7f5;
+  color:#1b3a2f;
+}
+
+header{
+  background:linear-gradient(135deg,#0f5132,#198754);
+  color:white;
+  padding:60px 20px;
+  text-align:center;
+}
+
+header h1{
+  font-size:32px;
+  margin-bottom:10px;
+}
+
+header p{
+  opacity:.9;
+}
+
+.container{
+  max-width:900px;
+  margin:auto;
+  padding:40px 20px;
+}
+
+.card{
+  background:white;
+  padding:30px;
+  border-radius:14px;
+  box-shadow:0 10px 30px rgba(0,0,0,.08);
+  margin-bottom:30px;
+}
+
+h2{
+  margin-bottom:15px;
+}
+
+input, select, button{
+  width:100%;
+  padding:12px;
+  margin-top:10px;
+  border-radius:8px;
+  border:1px solid #ccc;
+  font-size:15px;
+}
+
+button{
+  background:#198754;
+  color:white;
+  font-weight:bold;
+  border:none;
+  cursor:pointer;
+  transition:.2s;
+}
+
+button:hover{
+  background:#157347;
+}
+
+.hidden{
+  display:none;
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  font-size:13px;
+  color:#666;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Seleção Corporativa Brasil</h1>
+  <p>Processo de recrutamento para oportunidades na área de Recursos Humanos</p>
+</header>
+
+<div class="container">
+
+  <!-- TEXTO -->
+  <div class="card">
+    <h2>Participe do nosso banco de talentos</h2>
+    <p>
+    Estamos conduzindo um processo seletivo para profissionais interessados em atuar
+    na área de Recursos Humanos em empresas do setor corporativo e de beleza.
+    </p>
+    <br>
+    <p>
+    Caso tenha interesse em participar das próximas etapas, preencha o formulário abaixo.
+    Os dados serão utilizados exclusivamente para fins de recrutamento,
+    conforme nossa política de privacidade.
+    </p>
+  </div>
+
+  <!-- ETAPA 1 -->
+  <div class="card" id="etapa1">
+    <h2>Cadastro inicial</h2>
+
+    <input type="text" placeholder="Nome completo" required>
+    <input type="email" placeholder="E-mail" required>
+    <input type="email" placeholder="Confirmar e-mail" required>
+    <input type="tel" placeholder="WhatsApp" required>
+
+    <button onclick="mostrarEtapa2()">Continuar processo seletivo</button>
+  </div>
+
+  <!-- ETAPA 2 PRIVADA -->
+  <div class="card hidden" id="etapa2">
+    <h2>Informações complementares</h2>
+
+    <input type="date" placeholder="Data de nascimento">
+    <input type="text" placeholder="CPF">
+    <input type="text" placeholder="RG">
+
+    <select>
+      <option>Gênero</option>
+      <option>Feminino</option>
+      <option>Masculino</option>
+      <option>Prefiro não informar</option>
+    </select>
+
+    <button onclick="enviar()">Enviar candidatura</button>
+  </div>
+
+</div>
+
+<footer>
+© 2026 Seleção Corporativa Brasil • Todos os direitos reservados
+</footer>
+
+<script>
+function mostrarEtapa2(){
+  document.getElementById("etapa1").classList.add("hidden");
+  document.getElementById("etapa2").classList.remove("hidden");
+}
+
+function enviar(){
+  alert("Cadastro enviado com sucesso! Em breve entraremos em contato.");
+}
+</script>
+
+</body>
+</html>
